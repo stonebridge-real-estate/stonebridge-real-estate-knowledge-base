@@ -1,77 +1,30 @@
 {
+  "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Stonebridge Real Estate Co",
+  "name": "Clearwater Commercial Property Knowledge Base",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "primary": "#0B6BB3",
+    "light": "#3B9CD9",
+    "dark": "#0B6BB3"
   },
   "favicon": "/favicon.svg",
-  "navbar": {
-    "links": [
-      {
-        "href": "mailto:support@mintlify.com",
-        "label": "Support"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
-    }
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
-  },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
-    ],
-    "display": "header"
-  },
   "navigation": {
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "icon": "book-open-cover",
-          "href": "https://mintlify.com/docs"
-        },
-        {
-          "anchor": "Blog",
-          "icon": "newspaper",
-          "href": "https://mintlify.com/blog"
-        }
-      ]
-    },
-    "pages": [
+    "groups": [
       {
-        "group": "Stonebridge Real Estate Co",
+        "group": "More Topics",
         "pages": [
-          "index"
+          "stonebridge-real-estate-co-reviews"
+        ]
+      },
+      {
+        "group": "About",
+        "pages": [
+          "about-this-guide"
         ]
       }
     ]
   },
-  "styling": {
-    "eyebrows": "breadcrumbs"
-  },
-  "metadata": {
-    "timestamp": false
+  "footer": {
+    "socials": {}
   }
 }
