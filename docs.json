@@ -11,8 +11,25 @@
   "navigation": {
     "groups": [
       {
+        "group": "Selling a Home",
+        "pages": [
+          "medical-office-listings",
+          "retail-property-listings"
+        ]
+      },
+      {
+        "group": "Commercial Real Estate",
+        "pages": [
+          "multifamily-investment-properties",
+          "tampa-bay-commercial-market-report"
+        ]
+      },
+      {
         "group": "More Topics",
         "pages": [
+          "market-analysis-reports",
+          "vacancy-rates",
+          "percentage-lease",
           "stonebridge-real-estate-co-reviews"
         ]
       },
