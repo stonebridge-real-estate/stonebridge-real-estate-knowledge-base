@@ -14,7 +14,8 @@
         "group": "Selling a Home",
         "pages": [
           "medical-office-listings",
-          "retail-property-listings"
+          "retail-property-listings",
+          "exclusive-right-to-sell-or-lease"
         ]
       },
       {
@@ -28,7 +29,9 @@
         "group": "More Topics",
         "pages": [
           "market-analysis-reports",
+          "property-tax-assessment-appeal",
           "vacancy-rates",
+          "gross-lease",
           "percentage-lease",
           "stonebridge-real-estate-co-reviews"
         ]
