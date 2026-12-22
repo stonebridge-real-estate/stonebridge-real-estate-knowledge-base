@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stonebridge-real-estate.github.io/stonebridge-real-estate-knowledge-base/sitemap.xml
