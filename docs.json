@@ -21,6 +21,8 @@
       {
         "group": "Commercial Real Estate",
         "pages": [
+          "pinellas-county-commercial-listings",
+          "commercial-real-estate-environmental-site-assessment",
           "multifamily-investment-properties",
           "tampa-bay-commercial-market-report"
         ]
@@ -30,9 +32,12 @@
         "pages": [
           "market-analysis-reports",
           "property-tax-assessment-appeal",
+          "boma-measurements-and-standards",
           "vacancy-rates",
+          "tenant-improvement-allowances",
           "gross-lease",
           "percentage-lease",
+          "alc-designation",
           "stonebridge-real-estate-co-reviews"
         ]
       },
