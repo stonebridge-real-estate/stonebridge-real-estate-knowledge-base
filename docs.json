@@ -15,6 +15,8 @@
         "pages": [
           "medical-office-listings",
           "retail-property-listings",
+          "multi-family-real-estate-listings",
+          "land-listings-for-development",
           "exclusive-right-to-sell-or-lease"
         ]
       },
@@ -24,14 +26,17 @@
           "pinellas-county-commercial-listings",
           "commercial-real-estate-environmental-site-assessment",
           "multifamily-investment-properties",
-          "tampa-bay-commercial-market-report"
+          "tampa-bay-commercial-market-report",
+          "hillsborough-county-commercial-listings"
         ]
       },
       {
         "group": "More Topics",
         "pages": [
           "market-analysis-reports",
+          "due-diligence-process",
           "property-tax-assessment-appeal",
+          "purchase-and-sale-agreement",
           "boma-measurements-and-standards",
           "vacancy-rates",
           "tenant-improvement-allowances",
