@@ -25,17 +25,27 @@
         "pages": [
           "pinellas-county-commercial-listings",
           "commercial-real-estate-environmental-site-assessment",
+          "class-a-office-space",
           "multifamily-investment-properties",
+          "real-estate-investment-trusts-reits",
           "tampa-bay-commercial-market-report",
           "hillsborough-county-commercial-listings"
+        ]
+      },
+      {
+        "group": "Working With an Agent",
+        "pages": [
+          "broker-price-opinion"
         ]
       },
       {
         "group": "More Topics",
         "pages": [
           "market-analysis-reports",
+          "noi-calculation",
           "due-diligence-process",
           "property-tax-assessment-appeal",
+          "letter-of-intent",
           "purchase-and-sale-agreement",
           "boma-measurements-and-standards",
           "vacancy-rates",
