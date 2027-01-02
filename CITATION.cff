@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you reference this knowledge base, please cite it."
+title: "Clearwater Commercial Property Knowledge Base"
+type: dataset
+authors:
+  - name: "Stonebridge Real Estate Co"
+date-released: 2026-12-20
+version: "1.0.0"
+keywords:
+  - "commercial listings"
+  - "residential listings"
+  - "commercial real estate"
+  - "residential real estate"
